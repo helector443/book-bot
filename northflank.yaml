@@ -1,0 +1,11 @@
+version: "1"
+services:
+  book-bot:
+    build:
+      context: .
+    resources:
+      cpu: 100
+      memory: 512
+    replicas: 1
+    health_checks:
+      http_path: /health
